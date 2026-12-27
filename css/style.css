@@ -1,0 +1,135 @@
+body{
+    color: #22223B;
+    font-family: "Montserrat", sans-serif;
+    background: linear-gradient(135deg, #E0FBFC, #C2DFE3);
+    padding: 50px 16px;
+}
+
+.form-card{
+    background-color: white;
+    box-shadow: 0 20px 50px rgba(34, 34, 59, 0.15);
+    max-width: 480px;
+    text-align: left;
+    margin: 0 auto;
+    padding: 40px;
+    border-radius: 20px;
+}
+
+.form-title {
+    font-size: 1.8rem;
+}
+
+.form-title::after{
+     content: "";
+    background-color: #EE6C4D;
+    display: block;
+    width: 50px;
+    height: 4px;
+    margin: 10px 0 0;
+    border-radius: 4px;
+}
+
+.form-subtitle{
+    color: #5C677D;
+    margin: 12px 0 20px
+}
+
+.benefits{
+    background-color: #F1FAFB;
+    list-style: none;
+    margin-bottom: 28px;
+    padding: 16px 20px;
+    border-radius: 12px;
+}
+
+.benefits li {
+    padding: 6px 0;
+    font-weight: 500;
+}
+
+.benefits li::before{
+    color: #2A9D8F;
+    content: "✓";
+    font-weight: 700;
+    margin-right: 12px;
+}
+
+.benefits li:not(:last-child){
+    border-bottom: 1px dashed #C2DFE3;
+}
+
+.field {
+    margin-bottom: 18px;
+}
+
+.field label {
+    display: block;
+    font-size: 0.9rem;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.required::after{
+    color: #EE6C4D;
+    content: "*";
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="password"],
+select{
+    border: 2px solid #DDE3EA;
+    color: #22223B;
+    background-color: #FAFBFC;
+    width: 100%;
+    padding: 12px 14px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+input:focus, select:focus{
+    border-color: #3D5A80;
+    outline: 3px solid rgba(61, 90, 128, 0.2);
+    background-color: white;
+}
+
+input::placeholder{
+    color: #A0AEC0;
+}
+
+.terms{
+    color: #5C677D;
+    margin: 8px 0 24px;
+    font-size: 0.9rem;
+}
+
+.submit-btn{
+    color: white;
+    background-color: #EE6C4D;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.submit-btn:hover{
+    background-color: #D9573A;
+}
+
+.login-text{
+    color: #5C677D;
+    margin-top: 20px;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.login-text a{
+    color: #3D5A80;
+    font-weight: 700;
+}
